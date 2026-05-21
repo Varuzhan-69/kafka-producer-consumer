@@ -1,0 +1,37 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+*.log
+logs/
+
+.DS_Store
+Thumbs.db
+
+.env
+*.env
+application-local.yml
+application-local.properties
+
+data/
+postgres-data/
+kafka-data/
+
+*.tmp
+*.bak
